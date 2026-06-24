@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área de Mensagens da Comunidade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="messages-container">
+                <!-- Mensagem 1 -->
+                <div class="message">
+                    <div class="message-header">
+                        <div>
+                            <span class="message-sender">João Silva</span>
+                            <span class="message-recipient">
+                                <i class="fas fa-user-secret direct-message-icon"></i>
+                                Maria Souza
+                            </span>
+                        </div>
+                        <span class="message-time">10/06/2023 14:30</span>
+                    </div>
+                    <div class="message-content">
+                        Olá Maria, tudo bem? Consegui resolver aquele problema que você mencionou na reunião. Vou enviar os detalhes por email.
+                    </div>
+                    <div class="message-actions">
+                        <button class="delete-btn">[x]</button>
+                    </div>
+                </div>
+                
+                <!-- Mensagem 2 -->
+                <div class="message">
+                    <div class="message-header">
+                        <div>
+                            <span class="message-sender">Ana Paula</span>
+                        </div>
+                        <span class="message-time">10/06/2023 14:45</span>
+                    </div>
+                    <div class="message-content">
+                        Pessoal, lembrete: nossa próxima reunião será na quarta-feira às 10h. Por favor, confirmem presença.
+                    </div>
+                    <div class="message-actions">
+                        <button class="delete-btn">[x]</button>
+                    </div>
+                </div>
+                
+                <!-- Mensagem 3 -->
+                <div class="message">
+                    <div class="message-header">
+                        <div>
+                            <span class="message-sender">Carlos Mendes</span>
+                            <span class="message-recipient">
+                                <i class="fas fa-user-secret direct-message-icon"></i>
+                                João Silva
+                            </span>
+                        </div>
+                        <span class="message-time">10/06/2023 15:20</span>
+                    </div>
+                    <div class="message-content">
+                        João, você poderia me enviar o link daquele documento que compartilhou na última reunião? Não consegui acessar pelo email.
+                    </div>
+                    <div class="message-actions">
+                        <button class="delete-btn">[x]</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <textarea class="message-input" placeholder="Digite sua mensagem aqui..."></textarea>
+                <button class="send-btn">ENVIAR</button>
+            </div>
+        </div>
+        
+        <div class="sidebar">
+            <div class="sidebar-title">Enviar mensagem direta para:</div>
+            <ul class="user-list">
+                <li class="user-item">Todos</li>
+                <li class="user-item selected">Maria Souza</li>
+                <li class="user-item">João Silva</li>
+                <li class="user-item">Ana Paula</li>
+                <li class="user-item">Carlos Mendes</li>
+                <li class="user-item">Pedro Alves</li>
+                <li class="user-item">Juliana Costa</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
